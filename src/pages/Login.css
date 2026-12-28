@@ -1,0 +1,221 @@
+.login-page {
+  min-height: 100vh;
+  color: #17212b;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(244, 185, 66, 0.28), transparent 24rem),
+    radial-gradient(circle at 88% 82%, rgba(74, 144, 226, 0.16), transparent 22rem),
+    #f7f8fa;
+}
+
+.login-page nav {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  box-sizing: border-box;
+  background: #111827;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
+}
+
+.login-page nav a {
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.login-page nav a:hover,
+.login-page nav a:focus-visible {
+  color: #ffb703;
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+.login-main {
+  min-height: calc(100vh - 72px);
+  display: grid;
+  place-items: center;
+  padding: 48px 20px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: min(440px, 100%);
+  box-sizing: border-box;
+  padding: 38px;
+  border: 1px solid rgba(23, 33, 43, 0.08);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
+  text-align: left;
+}
+
+.login-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.login-heading > span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #b56d00;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.login-heading h1 {
+  margin: 0 0 8px;
+  color: #17212b;
+  font-size: clamp(1.8rem, 5vw, 2.35rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.login-heading p {
+  margin: 0;
+  color: #68737e;
+  font-size: 0.95rem;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-field {
+  display: grid;
+  gap: 7px;
+}
+
+.login-field label {
+  color: #34404b;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.login-field input {
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid #d8dee5;
+  border-radius: 10px;
+  color: #17212b;
+  background: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.login-field input::placeholder {
+  color: #98a2ad;
+}
+
+.login-field input:hover {
+  border-color: #b6c0ca;
+}
+
+.login-field input:focus {
+  border-color: #d99306;
+  box-shadow: 0 0 0 4px rgba(217, 147, 6, 0.12);
+  outline: none;
+}
+
+.login-field input[aria-invalid="true"] {
+  border-color: #dc3545;
+}
+
+.login-error {
+  margin: -2px 0 0;
+  color: #c62828;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.login-button {
+  min-height: 50px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #17212b;
+  font: inherit;
+  font-size: 0.96rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(23, 33, 43, 0.16);
+  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.login-button:hover,
+.login-button:focus-visible {
+  background: #d99306;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(217, 147, 6, 0.22);
+  outline: none;
+}
+
+.register-text {
+  margin: 2px 0 0;
+  color: #68737e;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.register-text a {
+  color: #9a6700;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.register-text a:hover,
+.register-text a:focus-visible {
+  color: #17212b;
+  text-decoration: underline;
+}
+
+body:has(.login-page) {
+  background: #f7f8fa;
+}
+
+body:has(.login-page) #root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  display: block;
+  text-align: initial;
+  color-scheme: light;
+}
+
+@media (max-width: 520px) {
+  .login-page nav {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 10px 12px;
+  }
+
+  .login-page nav a {
+    padding: 7px 8px;
+    font-size: 0.82rem;
+  }
+
+  .login-main {
+    align-items: start;
+    min-height: calc(100vh - 72px);
+    padding: 28px 14px;
+  }
+
+  .login-card {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+}
